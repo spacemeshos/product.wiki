@@ -14,5 +14,6 @@ Note that the requirements below are tentative and subject to change pending fur
 - 4 cores or more CPU
 
 (1) Subject to change pending further testing
+
 (2) A modern GPU considerably reduces a Spacemesh full node setup time. It is possible to setup a Spacemesh full node without a GPU but setup phase will take up to x100 longer
 
