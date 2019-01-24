@@ -1,5 +1,5 @@
-# System Requirements
-The requirements below are tentative and subject to change pending further testing
+# Full Node Operational Requirements
+Note that the requirements below are tentative and subject to change pending further testing.
 
 #### Minimum Setup 
 - Desktop computer with modern Intel or AMD multi-core CPU
