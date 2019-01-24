@@ -2,18 +2,18 @@
 Note that the requirements below are tentative and subject to change pending further testing.
 
 #### Minimum Setup 
-- Desktop computer with modern Intel or AMD multi-core CPU
+- Desktop computer with modern Intel or AMD multi-core CPU - 2 ore more cores
 - 4GB RAM
 - 150GB free space on a magnetic hard-drive or SSD drive (1)
-- Always on unmetered broadband Internet connection
+- An always on unmetered broadband Internet connection
+- Supported OS: Windows 10, OS X, Linux
 
 #### Recommended Setup
 - 8 GB or 16 GB RAM
-- An AMD or Nvidia GPU supporting OpenCL (2)
-- Configuration to accept incoming Internet connection to a full node port
+- A modern AMD or Nvidia GPU with OpenCL support (2)
+- Configuration to accept incoming Internet connections to a port
 - 4 cores or more CPU
 
 (1) Subject to change pending further testing
-
 (2) A modern GPU considerably reduces a Spacemesh full node setup time. It is possible to setup a Spacemesh full node without a GPU but setup phase will take up to x100 longer
 
