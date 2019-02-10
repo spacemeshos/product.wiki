@@ -7,11 +7,13 @@ Note that the requirements below are tentative and subject to change pending fur
 - 150GB free space on a magnetic hard-drive or SSD drive (1)
 - An always on unmetered broadband Internet connection
 - Linux, OS X or Windows 10 OS
+- Internet connection speed - TBD
 
 #### Recommended System Requirements
 - A modern AMD or Nvidia GPU with OpenCL support (2)
 - Configuration to accept incoming Internet connections to a port
 - 4 or more CPU cores
+- Internet connection speed - TBD
 
 #### Operational Requirements 
 1. As long as a user's system and configuration meet the recommended system requirements, the Full Node use of CPU should be limited during normal operation (post the initial setup phase) to one CPU core
