@@ -20,3 +20,6 @@ Note that the requirements below are tentative and subject to change pending fur
 (1) Subject to change pending further testing
 (2) A modern GPU considerably reduces a Spacemesh full node setup time. It is possible to setup a Spacemesh full node on a system without a GPU, but in this case, the setup phase will take up to x100 longer than with the same system with a GPU supporting OpenCL
 
+#### POST Setup Requirements
+1. POST setup phase should use the PC's GPU as it the most efficient way to perform the setup work, with at least x10 improvement over a CPU implementation. 
+
