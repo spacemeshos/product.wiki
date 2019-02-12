@@ -2,7 +2,7 @@
 Note that the requirements below are tentative and subject to change pending further testing.
  
 #### Minimum System Requirements 
-- Desktop computer with modern Intel or AMD multi-core CPU (2 ore more cores)
+- Desktop computer with modern Intel or AMD multi-core CPU (2 or more cores)
 - 4GB RAM
 - 150GB free space on a magnetic hard-drive or SSD drive (1)
 - An always on unmetered broadband Internet connection
