@@ -3,14 +3,15 @@ Note that the requirements below are tentative and subject to change pending fur
  
 #### Minimum System Requirements 
 - Desktop computer with modern Intel or AMD multi-core CPU (2 ore more cores)
-- 4GB RAM (8 GB or 16 GB recommended)
+- 4GB RAM
 - 150GB free space on a magnetic hard-drive or SSD drive (1)
 - An always on unmetered broadband Internet connection
 - Linux, OS X or Windows 10 OS
-- Internet connection speed. Download: TBD mbps. Upload: TBD mbps.
+- Internet connection speed. Download: TBD mbps. Upload: TBD mbps
 
 #### Recommended System Requirements
 - A modern AMD or Nvidia GPU with OpenCL support (2)
+- 16 GB RAM
 - Configuration to accept incoming Internet connections to a port
 - 4 or more CPU cores
 - Internet connection speed. Download: TBD mbps. Upload: TBD mbps.
