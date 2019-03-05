@@ -10,7 +10,7 @@ Note that the requirements below are tentative and subject to change pending fur
 - Internet connection speed. Download: TBD mbps. Upload: TBD mbps
 - Configuration to accept incoming Internet connections to a port
 
-#### Linux Requirements
+#### Supported Linux Distributions
 - The `Spacemesh App` software distribution which includes the full node, a GUI wallet and a full node dashboard is an Electron App. Electrons apps are supported on Ubuntu 12.04 and newer, Fedora 21 and Debian 8. [Additional Info](https://electronjs.org/docs/tutorial/support)
 - You can still run a full node and sue a wallet if you are running another flavor of Linux which doesn't support 'Electron Apps`. On such a system, you can install the `Full Node Linux Distro` which includes the full node and a CLI wallet, or build and run the full node and CLI wallet from source
 
