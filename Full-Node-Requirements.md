@@ -6,9 +6,13 @@ Note that the requirements below are tentative and subject to change pending fur
 - 4GB RAM
 - 150GB free space on a magnetic hard-drive or SSD drive (1)
 - An always on unmetered broadband Internet connection
-- Linux, OS X or Windows 10 OS
+- OS X, Windows 10, or Linux
 - Internet connection speed. Download: TBD mbps. Upload: TBD mbps
 - Configuration to accept incoming Internet connections to a port
+
+#### Linux Requirements
+- The `Spacemesh App` software distribution which includes the full node, a GUI wallet and a full node dashboard is an Electron App. Electrons apps are supported on Ubuntu 12.04 and newer, Fedora 21 and Debian 8. [Additional Info](https://electronjs.org/docs/tutorial/support)
+- You can still run a full node and sue a wallet if you are running another flavor of Linux which doesn't support 'Electron Apps`. On such a system, you can install the `Full Node Linux Distro` which includes the full node and a CLI wallet, or build and run the full node and CLI wallet from source
 
 #### Recommended System Requirements
 - A modern AMD or Nvidia GPU with OpenCL support (2)
@@ -24,5 +28,5 @@ Note that the requirements below are tentative and subject to change pending fur
 (2) A modern GPU considerably reduces a Spacemesh full node setup time. It is possible to setup a Spacemesh full node on a system without a GPU, but in this case, the setup phase will take up to x100 longer than with the same system with a GPU supporting OpenCL
 
 #### POST Setup Requirements
-1. POST setup phase should use the PC's GPU as it the most efficient way to perform the setup work, with at least x10 improvement over a CPU implementation. 
+1. POST setup phase should use the PC's GPU as it the most efficient way to perform the setup work, with at least x10 improvement over a CPU implementation
 
