@@ -1,1 +1,0 @@
-Testnet Release 1 milestone requirements are available here https://testnet.spacemesh.io/#/requirements
