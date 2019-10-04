@@ -1,2 +1,3 @@
 Welcome to the product wiki!
-Please start by reading the [product plan](https://github.com/spacemeshos/product/blob/master/product_plan.md)
+We use .md files in the main code tree for specs.
+Start learning by reading [readme.md](https://github.com/spacemeshos/product/blob/master/README.md)
